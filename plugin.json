@@ -1,0 +1,18 @@
+{
+  "name": "ai-image-extender",
+  "displayName": "AI Image Extender - Outpaint and reframe images seamlessly across aspect ratios while matching lighting | Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-image-extender",
+  "homepage": "https://github.com/vbc-official/ai-image-extender",
+  "description": "Outpaint and reframe images seamlessly across aspect ratios while matching lighting. Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng. Target: Designers, Marketers / Thiết kế, Nhà quảng cáo.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "EN: Activate when a user needs to adapt a square or vertical photo into a widescreen banner (16:9, 21:9), Reels/Stories (9:16), or marketplace hero image",
+    "EN: Activate when an image is cropped too tightly and needs breathing room or clean negative space for headlines, CTAs, and logos",
+    "VI: Kích hoạt khi người dùng cần chuyển đổi tỷ lệ ảnh vuông/dọc sang banner ngang 16:9, ảnh dọc 9:16 cho TikTok/Reels hoặc ảnh bìa website"
+  ]
+}
