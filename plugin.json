@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-image-extender",
   "homepage": "https://github.com/vbc-official",
-  "description": "Outpaint and reframe images seamlessly across aspect ratios while matching lighting. Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng. Target: Designers, Marketers / Thiết kế, Nhà quảng cáo.",
+  "description": "Outpaint and reframe images seamlessly across aspect ratios while matching lighting | Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "EN: Activate when a user needs to adapt a square or vertical photo into a widescreen banner (16:9, 21:9), Reels/Stories (9:16), or marketplace hero image",
