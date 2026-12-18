@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-image-extender",
-  "homepage": "https://github.com/vbc-official/ai-image-extender",
+  "homepage": "https://github.com/vbc-official",
   "description": "Outpaint and reframe images seamlessly across aspect ratios while matching lighting. Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng. Target: Designers, Marketers / Thiết kế, Nhà quảng cáo.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

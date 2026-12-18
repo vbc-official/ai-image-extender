@@ -1,14 +1,7 @@
 ---
 name: ai-image-extender
-description: "Outpaint and reframe images seamlessly across aspect ratios while matching lighting. / Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng."
-metadata:
-  title: "AI Image Extender"
-  group: "Global Bilingual"
-  target_users: "Designers, Marketers / Thiết kế, Nhà quảng cáo"
-  menu_categories:
-    - "Design"
-    - "Marketing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Image Extender: Outpaint and reframe images seamlessly across aspect ratios while matching lighting. / Mở rộng khung hình ảnh tự nhiên sang mọi tỷ lệ mà vẫn giữ đồng nhất ánh sáng.
 ---
 
 # AI Image Extender
